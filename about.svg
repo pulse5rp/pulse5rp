@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="860" height="230" viewBox="0 0 860 230">
+  <style>
+    .t { font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+    .h { font-size: 30px; font-weight: 800; letter-spacing: 9px; }
+    .l { font-size: 18px; font-weight: 500; letter-spacing: 0.5px; }
+    .b { font-weight: 800; }
+    .main  { animation: flick 4s infinite steps(1); }
+    .ghA   { animation: jitA 2.7s infinite steps(1); }
+    .ghB   { animation: jitB 3.3s infinite steps(1); }
+    .slice { animation: jitS 1.9s infinite steps(1); }
+    @keyframes flick {
+      0%,100% { opacity: 1; }
+      31% { opacity: .35; } 32% { opacity: 1; } 33% { opacity: .6; } 34% { opacity: 1; }
+      77% { opacity: .5; } 78% { opacity: 1; }
+    }
+    @keyframes jitA {
+      0%,100% { transform: translate(0,0); opacity: 0; }
+      20% { transform: translate(-4px,1px); opacity: .8; }
+      22% { transform: translate(3px,-1px); opacity: .8; }
+      24% { transform: translate(0,0); opacity: 0; }
+      65% { transform: translate(5px,0); opacity: .7; }
+      67% { transform: translate(-2px,1px); opacity: .7; }
+      69% { transform: translate(0,0); opacity: 0; }
+    }
+    @keyframes jitB {
+      0%,100% { transform: translate(0,0); opacity: 0; }
+      40% { transform: translate(3px,1px); opacity: .5; }
+      42% { transform: translate(-5px,0); opacity: .5; }
+      44% { transform: translate(0,0); opacity: 0; }
+      86% { transform: translate(-3px,-1px); opacity: .5; }
+      88% { transform: translate(0,0); opacity: 0; }
+    }
+    @keyframes jitS {
+      0%,100% { transform: translate(0,0); opacity: 0; }
+      10% { transform: translate(14px,0); opacity: 1; }
+      13% { transform: translate(-9px,0); opacity: 1; }
+      15% { transform: translate(0,0); opacity: 0; }
+      52% { transform: translate(-16px,0); opacity: 1; }
+      55% { transform: translate(7px,0); opacity: 1; }
+      57% { transform: translate(0,0); opacity: 0; }
+      81% { transform: translate(10px,0); opacity: 1; }
+      83% { transform: translate(0,0); opacity: 0; }
+    }
+  </style>
+  <defs>
+    <g id="txt" class="t">
+      <text x="20" y="44" class="h">ОБО МНЕ</text>
+      <rect x="20" y="60" width="820" height="1" opacity=".35"/>
+      <text x="20" y="98" class="l">— Пишу на <tspan class="b">Python</tspan>: боты, утилиты и автоматизация</text>
+      <text x="20" y="130" class="l">— Работаю с <tspan class="b">LLM и AI</tspan></text>
+      <text x="20" y="162" class="l">— Создаю <tspan class="b">сайты, веб-проекты и REST API</tspan> на FastAPI</text>
+      <text x="20" y="194" class="l">— Изучаю <tspan class="b">кибербезопасность</tspan></text>
+    </g>
+    <clipPath id="c1">
+      <rect x="0" y="80" width="860" height="14">
+        <animate attributeName="y" values="80;150;20;175;110;60;130" dur="1.9s" calcMode="discrete" repeatCount="indefinite"/>
+        <animate attributeName="height" values="14;8;22;10;18;6;12" dur="1.9s" calcMode="discrete" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="c2">
+      <rect x="0" y="30" width="860" height="10">
+        <animate attributeName="y" values="30;120;185;90;15" dur="2.3s" calcMode="discrete" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <use xlink:href="#txt" href="#txt" fill="#6f7277" class="ghA"/>
+  <use xlink:href="#txt" href="#txt" fill="#ffffff" class="ghB"/>
+  <use xlink:href="#txt" href="#txt" fill="#d0d0d0" class="main"/>
+  <g clip-path="url(#c1)">
+    <use xlink:href="#txt" href="#txt" fill="#e6e6e6" class="slice"/>
+  </g>
+  <g clip-path="url(#c2)">
+    <use xlink:href="#txt" href="#txt" fill="#9a9da2" class="ghA"/>
+  </g>
+</svg>
