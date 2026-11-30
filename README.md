@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Unbounded&weight=800&size=52&duration=1&pause=100000&color=D0D0D0&center=true&vCenter=true&repeat=false&width=700&height=80&letterSpacing=8&lines=PULSE5RP" alt="PULSE5RP"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Unbounded&weight=800&size=52&duration=1&pause=100000&color=D0D0D0&center=true&vCenter=true&repeat=false&width=700&height=80&letterSpacing=8&lines=PULSE5RP" alt="PULSE"/>
   <br/>
   <img src="https://readme-typing-svg.demolab.com?font=Unbounded&weight=500&size=16&duration=1&pause=100000&color=D0D0D0&center=true&vCenter=true&repeat=false&width=700&height=30&letterSpacing=4&lines=PYTHON%20%7C%20WEB%20%7C%20AI%20%7C%20CYBERSECURITY" alt="Python | Web | AI | Cybersecurity"/>
 </p>
