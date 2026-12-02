@@ -18,12 +18,12 @@
 </p>
 
 <p align="center">
-  <img src="about.svg" width="100%" alt="Обо мне"/>
+  <img src="about.svg" width="100%" alt="Био"/>
 </p>
 
 <p align="center"><a href="https://guns.lol/pulse.github">guns.lol/pulse.github</a></p>
 
-## Технологии и инструменты
+## С чем я работаю?
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,js,nodejs,react,html,css,kali,linux,ubuntu,github,bash,vscode&perline=7&theme=dark"/>
