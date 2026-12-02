@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="860" height="230" viewBox="0 0 860 230">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="860" height="198" viewBox="0 0 860 198">
   <style>
     .t { font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
     .h { font-size: 30px; font-weight: 800; letter-spacing: 9px; }
@@ -49,7 +49,6 @@
       <text x="20" y="98" class="l">— Пишу на <tspan class="b">Python</tspan>: боты, утилиты и автоматизация</text>
       <text x="20" y="130" class="l">— Работаю с <tspan class="b">LLM и AI</tspan></text>
       <text x="20" y="162" class="l">— Создаю <tspan class="b">сайты, веб-проекты и REST API</tspan> на FastAPI</text>
-      <text x="20" y="194" class="l">— Изучаю <tspan class="b">кибербезопасность</tspan></text>
     </g>
     <clipPath id="c1">
       <rect x="0" y="80" width="860" height="14">
