@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Unbounded&weight=800&size=52&duration=1&pause=100000&color=D0D0D0&center=true&vCenter=true&repeat=false&width=700&height=80&letterSpacing=8&lines=PULSE5RP" alt="PULSE"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Unbounded&weight=800&size=52&duration=1&pause=100000&color=D0D0D0&center=true&vCenter=true&repeat=false&width=700&height=80&letterSpacing=8&lines=PULSE" alt="PULSE"/>
   <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Unbounded&weight=500&size=16&duration=1&pause=100000&color=D0D0D0&center=true&vCenter=true&repeat=false&width=700&height=30&letterSpacing=4&lines=PYTHON%20%7C%20WEB%20%7C%20AI%20%7C%20CYBERSECURITY" alt="Python | Web | AI | Cybersecurity"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Unbounded&weight=500&size=16&duration=1&pause=100000&color=D0D0D0&center=true&vCenter=true&repeat=false&width=700&height=30&letterSpacing=4&lines=PYTHON%20%7C%20WEB%20%7C%20AI" alt="Python | Web | AI"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Unbounded&weight=500&size=20&letterSpacing=2&duration=3000&pause=800&color=D0D0D0&center=true&vCenter=true&width=700&lines=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%21%20%D0%AF%20Pulse;Python-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA;%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D1%8E%20%D1%81%20LLM%20%D0%B8%20AI;%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D1%8E%20%D1%81%D0%B0%D0%B9%D1%82%D1%8B%20%D0%B8%20API;%D0%98%D0%B7%D1%83%D1%87%D0%B0%D1%8E%20%D0%BA%D0%B8%D0%B1%D0%B5%D1%80%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D1%8C" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Unbounded&weight=500&size=20&letterSpacing=2&duration=3000&pause=800&color=D0D0D0&center=true&vCenter=true&width=700&lines=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%21%20%D0%AF%20Pulse;Python-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA;%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D1%8E%20%D1%81%20LLM%20%D0%B8%20AI;%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D1%8E%20%D1%81%D0%B0%D0%B9%D1%82%D1%8B%20%D0%B8%20API" alt="Typing SVG"/>
 </p>
 
 <p align="center">
