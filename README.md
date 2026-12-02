@@ -26,7 +26,7 @@
 ## С чем я работаю?
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,js,nodejs,react,html,css,kali,linux,ubuntu,github,bash,vscode&perline=7&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,js,nodejs,react,vue,html,css,kali,linux,arch,ubuntu,github,bash,vscode&perline=8&theme=dark"/>
 </p>
 
 <p align="center">
@@ -35,6 +35,9 @@
   <img src="https://img.shields.io/badge/REST%20API-c9c9c9?style=for-the-badge&logo=swagger&logoColor=1a1a1a&labelColor=a8a8a8&color=c9c9c9"/>
   <img src="https://img.shields.io/badge/FastAPI-c9c9c9?style=for-the-badge&logo=fastapi&logoColor=1a1a1a&labelColor=a8a8a8&color=c9c9c9"/>
   <img src="https://img.shields.io/badge/PostgreSQL-c9c9c9?style=for-the-badge&logo=postgresql&logoColor=1a1a1a&labelColor=a8a8a8&color=c9c9c9"/>
+  <img src="https://img.shields.io/badge/Telegram-c9c9c9?style=for-the-badge&logo=telegram&logoColor=1a1a1a&labelColor=a8a8a8&color=c9c9c9"/>
+  <img src="https://img.shields.io/badge/Discord-c9c9c9?style=for-the-badge&logo=discord&logoColor=1a1a1a&labelColor=a8a8a8&color=c9c9c9"/>
+  <img src="https://img.shields.io/badge/Parsing-c9c9c9?style=for-the-badge&logo=scrapy&logoColor=1a1a1a&labelColor=a8a8a8&color=c9c9c9"/>
 </p>
 
 ## Статистика
