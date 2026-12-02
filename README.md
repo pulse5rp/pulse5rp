@@ -5,7 +5,7 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Unbounded&weight=800&size=52&duration=1&pause=100000&color=D0D0D0&center=true&vCenter=true&repeat=false&width=700&height=80&letterSpacing=8&lines=PULSE" alt="PULSE"/>
   <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Unbounded&weight=500&size=16&duration=1&pause=100000&color=D0D0D0&center=true&vCenter=true&repeat=false&width=700&height=30&letterSpacing=4&lines=PYTHON%20%7C%20WEB%20%7C%20AI" alt="Python | Web | AI"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Unbounded&weight=500&size=16&duration=1&pause=100000&color=D0D0D0&center=true&vCenter=true&repeat=false&width=700&height=30&letterSpacing=4&lines=PYTHON%20%7C%20JS%20%7C%20FASTAPI%20%7C%20REST%20API%20%7C%20WEB%20%7C%20AI" alt="Python | JS | FastAPI | REST API | Web | AI"/>
 </p>
 
 <p align="center">
